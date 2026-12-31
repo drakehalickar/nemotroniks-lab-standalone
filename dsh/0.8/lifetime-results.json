@@ -1,0 +1,464 @@
+{
+  "version": "0.8",
+  "ticks": 9000,
+  "swapAt": 3000,
+  "foodEvery": 120,
+  "rows": [
+    {
+      "trainSeed": 901,
+      "cond": "noSwap_frozen",
+      "swapAt": null,
+      "deathTick": 4188,
+      "marks": [
+        {
+          "t": 1000,
+          "fedPerCell": 174.5,
+          "alive": 2,
+          "cells": 2,
+          "EPerCell": 68.40589490636751,
+          "dead": false
+        },
+        {
+          "t": 2000,
+          "fedPerCell": 303,
+          "alive": 2,
+          "cells": 2,
+          "EPerCell": 48.321090924326846,
+          "dead": false
+        },
+        {
+          "t": 3000,
+          "fedPerCell": 413,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 44.84268753802237,
+          "dead": false
+        },
+        {
+          "t": 4000,
+          "fedPerCell": 419,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 7.647458210211894,
+          "dead": false
+        },
+        {
+          "t": 4188,
+          "fedPerCell": 419,
+          "alive": 0,
+          "cells": 2,
+          "EPerCell": 0,
+          "dead": true
+        }
+      ]
+    },
+    {
+      "trainSeed": 901,
+      "cond": "swap_frozen",
+      "swapAt": 3000,
+      "deathTick": 4120,
+      "marks": [
+        {
+          "t": 1000,
+          "fedPerCell": 174.5,
+          "alive": 2,
+          "cells": 2,
+          "EPerCell": 68.40589490636751,
+          "dead": false
+        },
+        {
+          "t": 2000,
+          "fedPerCell": 303,
+          "alive": 2,
+          "cells": 2,
+          "EPerCell": 48.321090924326846,
+          "dead": false
+        },
+        {
+          "t": 3000,
+          "fedPerCell": 413,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 44.84268753802237,
+          "dead": false
+        },
+        {
+          "t": 4000,
+          "fedPerCell": 415.5,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 5.052689298785342,
+          "dead": false
+        },
+        {
+          "t": 4120,
+          "fedPerCell": 415.5,
+          "alive": 0,
+          "cells": 2,
+          "EPerCell": 0,
+          "dead": true
+        }
+      ]
+    },
+    {
+      "trainSeed": 901,
+      "cond": "swap_plastic",
+      "swapAt": 3000,
+      "deathTick": 4129,
+      "marks": [
+        {
+          "t": 1000,
+          "fedPerCell": 174.5,
+          "alive": 2,
+          "cells": 2,
+          "EPerCell": 68.7458530871912,
+          "dead": false
+        },
+        {
+          "t": 2000,
+          "fedPerCell": 308.5,
+          "alive": 2,
+          "cells": 2,
+          "EPerCell": 51.487815964537205,
+          "dead": false
+        },
+        {
+          "t": 3000,
+          "fedPerCell": 418.5,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 44.85301361035314,
+          "dead": false
+        },
+        {
+          "t": 4000,
+          "fedPerCell": 421.5,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 5.411720265264897,
+          "dead": false
+        },
+        {
+          "t": 4129,
+          "fedPerCell": 421.5,
+          "alive": 0,
+          "cells": 2,
+          "EPerCell": 0,
+          "dead": true
+        }
+      ]
+    },
+    {
+      "trainSeed": 901,
+      "cond": "swap_linkOff",
+      "swapAt": 3000,
+      "deathTick": 2028,
+      "marks": [
+        {
+          "t": 1000,
+          "fedPerCell": 103.5,
+          "alive": 2,
+          "cells": 2,
+          "EPerCell": 38.34232064668909,
+          "dead": false
+        },
+        {
+          "t": 2000,
+          "fedPerCell": 152,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 1.1038990456806248,
+          "dead": false
+        },
+        {
+          "t": 2028,
+          "fedPerCell": 152,
+          "alive": 0,
+          "cells": 2,
+          "EPerCell": 0,
+          "dead": true
+        }
+      ]
+    },
+    {
+      "trainSeed": 902,
+      "cond": "noSwap_frozen",
+      "swapAt": null,
+      "deathTick": 5328,
+      "marks": [
+        {
+          "t": 1000,
+          "fedPerCell": 257.5,
+          "alive": 2,
+          "cells": 2,
+          "EPerCell": 68.89176459230646,
+          "dead": false
+        },
+        {
+          "t": 2000,
+          "fedPerCell": 350,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 27.91792840715125,
+          "dead": false
+        },
+        {
+          "t": 3000,
+          "fedPerCell": 447.5,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 41.778528768979356,
+          "dead": false
+        },
+        {
+          "t": 4000,
+          "fedPerCell": 491.5,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 27.048226859159556,
+          "dead": false
+        },
+        {
+          "t": 5000,
+          "fedPerCell": 538.5,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 13.615342355131276,
+          "dead": false
+        },
+        {
+          "t": 5328,
+          "fedPerCell": 538.5,
+          "alive": 0,
+          "cells": 2,
+          "EPerCell": 0,
+          "dead": true
+        }
+      ]
+    },
+    {
+      "trainSeed": 902,
+      "cond": "swap_frozen",
+      "swapAt": 3000,
+      "deathTick": 4142,
+      "marks": [
+        {
+          "t": 1000,
+          "fedPerCell": 257.5,
+          "alive": 2,
+          "cells": 2,
+          "EPerCell": 68.89176459230646,
+          "dead": false
+        },
+        {
+          "t": 2000,
+          "fedPerCell": 350,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 27.91792840715125,
+          "dead": false
+        },
+        {
+          "t": 3000,
+          "fedPerCell": 447.5,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 41.778528768979356,
+          "dead": false
+        },
+        {
+          "t": 4000,
+          "fedPerCell": 457.5,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 5.998743033658185,
+          "dead": false
+        },
+        {
+          "t": 4142,
+          "fedPerCell": 457.5,
+          "alive": 0,
+          "cells": 2,
+          "EPerCell": 0,
+          "dead": true
+        }
+      ]
+    },
+    {
+      "trainSeed": 902,
+      "cond": "swap_plastic",
+      "swapAt": 3000,
+      "deathTick": 4160,
+      "marks": [
+        {
+          "t": 1000,
+          "fedPerCell": 263.5,
+          "alive": 2,
+          "cells": 2,
+          "EPerCell": 72.32359323945632,
+          "dead": false
+        },
+        {
+          "t": 2000,
+          "fedPerCell": 384.5,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 30.776117397323294,
+          "dead": false
+        },
+        {
+          "t": 3000,
+          "fedPerCell": 479,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 42.40075112377591,
+          "dead": false
+        },
+        {
+          "t": 4000,
+          "fedPerCell": 489,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 6.697692330042553,
+          "dead": false
+        },
+        {
+          "t": 4160,
+          "fedPerCell": 489,
+          "alive": 0,
+          "cells": 2,
+          "EPerCell": 0,
+          "dead": true
+        }
+      ]
+    },
+    {
+      "trainSeed": 902,
+      "cond": "swap_linkOff",
+      "swapAt": 3000,
+      "deathTick": 870,
+      "marks": [
+        {
+          "t": 870,
+          "fedPerCell": 11.5,
+          "alive": 0,
+          "cells": 2,
+          "EPerCell": 0,
+          "dead": true
+        }
+      ]
+    },
+    {
+      "trainSeed": 903,
+      "cond": "noSwap_frozen",
+      "swapAt": null,
+      "deathTick": 2016,
+      "marks": [
+        {
+          "t": 1000,
+          "fedPerCell": 144.5,
+          "alive": 2,
+          "cells": 2,
+          "EPerCell": 33.475656522709755,
+          "dead": false
+        },
+        {
+          "t": 2000,
+          "fedPerCell": 209.5,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 0.6298041882020677,
+          "dead": false
+        },
+        {
+          "t": 2016,
+          "fedPerCell": 209.5,
+          "alive": 0,
+          "cells": 2,
+          "EPerCell": 0,
+          "dead": true
+        }
+      ]
+    },
+    {
+      "trainSeed": 903,
+      "cond": "swap_frozen",
+      "swapAt": 3000,
+      "deathTick": 2016,
+      "marks": [
+        {
+          "t": 1000,
+          "fedPerCell": 144.5,
+          "alive": 2,
+          "cells": 2,
+          "EPerCell": 33.475656522709755,
+          "dead": false
+        },
+        {
+          "t": 2000,
+          "fedPerCell": 209.5,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 0.6298041882020677,
+          "dead": false
+        },
+        {
+          "t": 2016,
+          "fedPerCell": 209.5,
+          "alive": 0,
+          "cells": 2,
+          "EPerCell": 0,
+          "dead": true
+        }
+      ]
+    },
+    {
+      "trainSeed": 903,
+      "cond": "swap_plastic",
+      "swapAt": 3000,
+      "deathTick": 2301,
+      "marks": [
+        {
+          "t": 1000,
+          "fedPerCell": 153,
+          "alive": 2,
+          "cells": 2,
+          "EPerCell": 39.324293906142124,
+          "dead": false
+        },
+        {
+          "t": 2000,
+          "fedPerCell": 226.5,
+          "alive": 1,
+          "cells": 2,
+          "EPerCell": 12.106597557185173,
+          "dead": false
+        },
+        {
+          "t": 2301,
+          "fedPerCell": 226.5,
+          "alive": 0,
+          "cells": 2,
+          "EPerCell": 0,
+          "dead": true
+        }
+      ]
+    },
+    {
+      "trainSeed": 903,
+      "cond": "swap_linkOff",
+      "swapAt": 3000,
+      "deathTick": 847,
+      "marks": [
+        {
+          "t": 847,
+          "fedPerCell": 28,
+          "alive": 0,
+          "cells": 2,
+          "EPerCell": 0,
+          "dead": true
+        }
+      ]
+    }
+  ]
+}

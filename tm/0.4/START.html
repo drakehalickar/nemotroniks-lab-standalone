@@ -1,0 +1,22 @@
+<!doctype html><html lang=ru><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'unsafe-inline';connect-src 'none'"><title>TM-LAB 0.4</title>
+<style>
+body{background:#08141c;color:#e5f3f6;font:16px/1.4 'Segoe UI',sans-serif;max-width:1240px;margin:auto;padding:2vw}h1,h3,p{margin:4px 0 12px}b,small{color:#5ce6c2}p,label,summary{color:#adbeca}main{display:grid;grid-template-columns:1.6fr 1fr;gap:16px}section,aside{background:#112431;padding:16px;border-radius:16px;border:1px solid #2a4150;min-width:0;overflow:auto}canvas{width:100%;display:block;background:#07131d;border-radius:12px}#arena{max-height:65vh;object-fit:contain}button,input,select{color:inherit;background:#203949;border:1px solid #476279;padding:9px;font:inherit;border-radius:9px;cursor:pointer}button:hover{border-color:#52e7ce}button:disabled{opacity:.45}#go{background:#60e2c3;color:#062523;font-weight:bold}header,nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0}header{justify-content:space-between}label{display:block;margin:10px 0}input[type=checkbox]{accent-color:#5ce6c2;transform:scale(1.35);margin-right:9px}input[type=number]{width:95px}table{width:100%;text-align:right;white-space:nowrap;border-collapse:collapse}td,th{padding:7px;border-bottom:1px solid #345064}th{color:#a7c8db}summary{cursor:pointer}#meter{font-variant-numeric:tabular-nums;color:#fac27b}#net{max-height:240px;object-fit:contain}#trace{margin-top:12px}section{margin-bottom:14px}@media(max-width:800px){main{display:block}aside{margin-bottom:15px}}
+</style><header><div><b>TM-LAB　/　0.4　 •　 ОФЛАЙН</b><h1>Тело и обратная связь</h1></div><button id=save>Скачать опыт · JSON</button></header>
+<p>Нажмите «Запуск», затем толкните тело. Оно получает координаты, скорость и контакт со стенками. Цели движения и награды нет.</p>
+<nav><button id=go>▶ Запуск</button><button id=stop>Стоп</button><button id=reset>Сброс</button><button id=kick>Возмутить среду</button><b id=clock></b></nav>
+<main><section><canvas id=arena width=680 height=680></canvas><p>Бирюзовый след — путь. Оранжевая стрелка — тяга. Вправо +X, вверх +Y.</p><div id=meter></div></section>
+<aside><h3>Условия опыта</h3>
+<select id=preset><option value=42>Старт 42 · широкая траектория</option><option value=43>Старт 43 · другая сеть</option><option value=44>Старт 44 · у стенки</option></select>
+<label><input type=checkbox id=open>Разомкнуть обратную связь</label><label><input type=checkbox id=freeze>Заморозить обучение</label>
+<details><summary>Дополнительные настройки</summary>
+<label>Старт <input id=seed type=number min=0 max=999999 value=42></label>
+<label>Пластичность <select id=eta><option>.0003</option><option>.003</option><option>.0001</option></select></label>
+<label>Трение, 1/с <select id=drag><option>1.6</option><option>0.8</option><option>2.4</option></select></label>
+<label><input id=short type=checkbox>Все задержки по 20 мс</label>
+<p>Сначала скачайте JSON. Смена старта или этих настроек очищает опыт и серию. Два верхних переключателя действуют сразу.</p></details>
+<canvas id=trace width=500 height=210></canvas><p>Сверху положение, снизу команды за последние 5 с. <b>X</b> и <span style="color:#ffbb73">Y</span>. При разрыве команды видны, тяга равна нулю.</p>
+<canvas id=net width=500 height=270></canvas><small>24 нейрона · 120 связей · цвет даёт знак состояния, размер — его величину. Яркость линий зависит от веса.</small></aside></main>
+<section><button id=compare>Сравнить на трёх стартах</button>
+<p>Отдельная серия с выбранными трением и пластичностью. Через 20 с веса фиксируются. Сравниваем две копии ещё 5 с, толкая одну. Меньший разрыв означает, что их позиции ближе. В повторе обе копии получают ощущения нетронутого тела.</p>
+<div id=results></div><small>Δ весов — среднеквадратичное изменение. Δ команд — среднее расстояние между командами копий. Путь и разрыв в единицах арены шириной 2. Энергия — средняя кинетическая при массе 1. Частота по пересечениям среднего уровня X не доказывает устойчивый ритм.</small></section>
+<script src=core.js></script><script src=ui.js></script></html>

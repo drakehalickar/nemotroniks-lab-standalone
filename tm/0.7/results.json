@@ -1,0 +1,63 @@
+[
+  {
+    "seed": 42,
+    "sec": 60,
+    "alive": 72,
+    "births": 72,
+    "peak": 72,
+    "dead": 1,
+    "edges": 139,
+    "formed": 139,
+    "broken": 0,
+    "largest": 72,
+    "sizes": [
+      72
+    ],
+    "eaten": 4432.159999998289,
+    "recycled": 0,
+    "returned": 10.019999999999875,
+    "sent": 20959.573333824002,
+    "blocked": 0
+  },
+  {
+    "seed": 43,
+    "sec": 60,
+    "alive": 6,
+    "births": 7,
+    "peak": 7,
+    "dead": 2,
+    "edges": 9,
+    "formed": 9,
+    "broken": 0,
+    "largest": 6,
+    "sizes": [
+      6
+    ],
+    "eaten": 1568.640000000212,
+    "recycled": 0,
+    "returned": 20.03999999999975,
+    "sent": 10156.889697763216,
+    "blocked": 0
+  },
+  {
+    "seed": 44,
+    "sec": 60,
+    "alive": 36,
+    "births": 61,
+    "peak": 47,
+    "dead": 26,
+    "edges": 58,
+    "formed": 103,
+    "broken": 45,
+    "largest": 32,
+    "sizes": [
+      32,
+      4
+    ],
+    "eaten": 2560.479999999991,
+    "recycled": 0,
+    "returned": 776.0600000000223,
+    "sent": 8593.931906434249,
+    "blocked": 0
+  }
+]

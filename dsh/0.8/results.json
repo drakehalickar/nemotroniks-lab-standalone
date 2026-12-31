@@ -1,0 +1,1372 @@
+{
+  "version": "0.8",
+  "dt": 0.05,
+  "gens": 100,
+  "colonies": 24,
+  "trainSeeds": [
+    901,
+    902,
+    903,
+    904,
+    905
+  ],
+  "testSeeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010,
+    5011,
+    5012,
+    5013,
+    5014,
+    5015,
+    5016,
+    5017,
+    5018,
+    5019,
+    5020
+  ],
+  "ms": 79869,
+  "rows": [
+    {
+      "cond": "pair-link",
+      "mode": "pair",
+      "hidden": 16,
+      "seed": 901,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3315,
+      "train": {
+        "meanFit": 70.6875,
+        "bestFit": 159,
+        "alive": 41,
+        "cells": 48,
+        "gain": 1972.9477842226647,
+        "fedTicks": 3393
+      },
+      "tests": {
+        "linkOn_plasticOff": {
+          "fedPerCell": 91.05,
+          "alivePct": 85,
+          "gainPerCell": 51.522743391183056,
+          "EPerCell": 44.022788110937576
+        },
+        "linkOn_plasticOn": {
+          "fedPerCell": 90.025,
+          "alivePct": 85,
+          "gainPerCell": 51.01081944489748,
+          "EPerCell": 43.572795293820214
+        },
+        "linkOff_plasticOff": {
+          "fedPerCell": 54.4,
+          "alivePct": 65,
+          "gainPerCell": 30.983039884517773,
+          "EPerCell": 26.21051780609082
+        },
+        "linkOff_plasticOn": {
+          "fedPerCell": 53.45,
+          "alivePct": 62.5,
+          "gainPerCell": 30.45153705636354,
+          "EPerCell": 25.878886259065524
+        },
+        "swapOff": {
+          "fedPerCell": 51.725,
+          "alivePct": 67.5,
+          "gainPerCell": 30.031575204484994,
+          "EPerCell": 23.42446682818467
+        },
+        "swapOn": {
+          "fedPerCell": 51.55,
+          "alivePct": 70,
+          "gainPerCell": 29.940300354792555,
+          "EPerCell": 23.38874583444342
+        }
+      }
+    },
+    {
+      "cond": "pair-link",
+      "mode": "pair",
+      "hidden": 16,
+      "seed": 902,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3421,
+      "train": {
+        "meanFit": 61.645833333333336,
+        "bestFit": 144,
+        "alive": 30,
+        "cells": 48,
+        "gain": 1633.5406056120526,
+        "fedTicks": 2959
+      },
+      "tests": {
+        "linkOn_plasticOff": {
+          "fedPerCell": 128.775,
+          "alivePct": 77.5,
+          "gainPerCell": 53.30661896182928,
+          "EPerCell": 44.83077449278106
+        },
+        "linkOn_plasticOn": {
+          "fedPerCell": 128.85,
+          "alivePct": 77.5,
+          "gainPerCell": 53.446163471456224,
+          "EPerCell": 45.06092416147672
+        },
+        "linkOff_plasticOff": {
+          "fedPerCell": 34.625,
+          "alivePct": 35,
+          "gainPerCell": 19.170216715851204,
+          "EPerCell": 16.44611429719703
+        },
+        "linkOff_plasticOn": {
+          "fedPerCell": 34.65,
+          "alivePct": 35,
+          "gainPerCell": 19.191668362434868,
+          "EPerCell": 16.448587951113957
+        },
+        "swapOff": {
+          "fedPerCell": 76.475,
+          "alivePct": 75,
+          "gainPerCell": 38.832194911677604,
+          "EPerCell": 30.046846142976968
+        },
+        "swapOn": {
+          "fedPerCell": 76.825,
+          "alivePct": 75,
+          "gainPerCell": 38.9965871928912,
+          "EPerCell": 30.267782423830973
+        }
+      }
+    },
+    {
+      "cond": "pair-link",
+      "mode": "pair",
+      "hidden": 16,
+      "seed": 903,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3437,
+      "train": {
+        "meanFit": 51.833333333333336,
+        "bestFit": 104.5,
+        "alive": 23,
+        "cells": 48,
+        "gain": 1492.8000000000015,
+        "fedTicks": 2488
+      },
+      "tests": {
+        "linkOn_plasticOff": {
+          "fedPerCell": 108.425,
+          "alivePct": 92.5,
+          "gainPerCell": 65.055,
+          "EPerCell": 37.362255290162814
+        },
+        "linkOn_plasticOn": {
+          "fedPerCell": 112.525,
+          "alivePct": 97.5,
+          "gainPerCell": 67.51500000000001,
+          "EPerCell": 40.36915593199701
+        },
+        "linkOff_plasticOff": {
+          "fedPerCell": 34.95,
+          "alivePct": 47.5,
+          "gainPerCell": 20.97000000000001,
+          "EPerCell": 9.68271739828541
+        },
+        "linkOff_plasticOn": {
+          "fedPerCell": 36.9,
+          "alivePct": 60,
+          "gainPerCell": 22.036606779287474,
+          "EPerCell": 11.207522523546317
+        },
+        "swapOff": {
+          "fedPerCell": 57.225,
+          "alivePct": 67.5,
+          "gainPerCell": 34.33500000000005,
+          "EPerCell": 9.481685530294575
+        },
+        "swapOn": {
+          "fedPerCell": 59.975,
+          "alivePct": 72.5,
+          "gainPerCell": 35.985000000000035,
+          "EPerCell": 11.406239406909153
+        }
+      }
+    },
+    {
+      "cond": "pair-link",
+      "mode": "pair",
+      "hidden": 16,
+      "seed": 904,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3496,
+      "train": {
+        "meanFit": 76.5625,
+        "bestFit": 135.5,
+        "alive": 39,
+        "cells": 48,
+        "gain": 1998.6769484252138,
+        "fedTicks": 3675
+      },
+      "tests": {
+        "linkOn_plasticOff": {
+          "fedPerCell": 104.65,
+          "alivePct": 62.5,
+          "gainPerCell": 46.37939052519566,
+          "EPerCell": 41.176279070999726
+        },
+        "linkOn_plasticOn": {
+          "fedPerCell": 102.175,
+          "alivePct": 62.5,
+          "gainPerCell": 46.15033855609768,
+          "EPerCell": 41.03062806947133
+        },
+        "linkOff_plasticOff": {
+          "fedPerCell": 53.6,
+          "alivePct": 50,
+          "gainPerCell": 28.65810641821916,
+          "EPerCell": 25.496905906915835
+        },
+        "linkOff_plasticOn": {
+          "fedPerCell": 52.975,
+          "alivePct": 50,
+          "gainPerCell": 28.276144825079296,
+          "EPerCell": 25.1263002549781
+        },
+        "swapOff": {
+          "fedPerCell": 61.65,
+          "alivePct": 62.5,
+          "gainPerCell": 32.70914358830059,
+          "EPerCell": 27.435244455264744
+        },
+        "swapOn": {
+          "fedPerCell": 60.775,
+          "alivePct": 62.5,
+          "gainPerCell": 32.38853256444993,
+          "EPerCell": 27.23084464349813
+        }
+      }
+    },
+    {
+      "cond": "pair-link",
+      "mode": "pair",
+      "hidden": 16,
+      "seed": 905,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3589,
+      "train": {
+        "meanFit": 30.604166666666668,
+        "bestFit": 75,
+        "alive": 17,
+        "cells": 48,
+        "gain": 881.4000000000004,
+        "fedTicks": 1469
+      },
+      "tests": {
+        "linkOn_plasticOff": {
+          "fedPerCell": 36.45,
+          "alivePct": 42.5,
+          "gainPerCell": 19.49589738552423,
+          "EPerCell": 14.736724760208014
+        },
+        "linkOn_plasticOn": {
+          "fedPerCell": 36.2,
+          "alivePct": 42.5,
+          "gainPerCell": 19.37344889047618,
+          "EPerCell": 14.726141169774134
+        },
+        "linkOff_plasticOff": {
+          "fedPerCell": 18.45,
+          "alivePct": 22.5,
+          "gainPerCell": 11.070000000000014,
+          "EPerCell": 4.163949197627834
+        },
+        "linkOff_plasticOn": {
+          "fedPerCell": 18.5,
+          "alivePct": 25,
+          "gainPerCell": 11.10000000000001,
+          "EPerCell": 4.360572064840617
+        },
+        "swapOff": {
+          "fedPerCell": 29.4,
+          "alivePct": 37.5,
+          "gainPerCell": 15.541819317914213,
+          "EPerCell": 11.171183076294017
+        },
+        "swapOn": {
+          "fedPerCell": 28.4,
+          "alivePct": 37.5,
+          "gainPerCell": 14.951348057713634,
+          "EPerCell": 10.770044891842613
+        }
+      }
+    },
+    {
+      "cond": "pair-nolink",
+      "mode": "pair",
+      "hidden": 16,
+      "seed": 901,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3585,
+      "train": {
+        "meanFit": 39.0625,
+        "bestFit": 78,
+        "alive": 21,
+        "cells": 48,
+        "gain": 1118.149638084897,
+        "fedTicks": 1875
+      },
+      "tests": {
+        "linkOn_plasticOff": {
+          "fedPerCell": 9.2,
+          "alivePct": 15,
+          "gainPerCell": 5.5200000000000005,
+          "EPerCell": 1.2288302017185924
+        },
+        "linkOn_plasticOn": {
+          "fedPerCell": 10.825,
+          "alivePct": 20,
+          "gainPerCell": 6.495000000000002,
+          "EPerCell": 1.6112078679417015
+        },
+        "linkOff_plasticOff": {
+          "fedPerCell": 47.575,
+          "alivePct": 55.00000000000001,
+          "gainPerCell": 28.282551293866184,
+          "EPerCell": 22.394507982319467
+        },
+        "linkOff_plasticOn": {
+          "fedPerCell": 47.025,
+          "alivePct": 55.00000000000001,
+          "gainPerCell": 28.043396114769592,
+          "EPerCell": 22.241032894183515
+        },
+        "swapOff": {
+          "fedPerCell": 4.675,
+          "alivePct": 2.5,
+          "gainPerCell": 2.8049999999999993,
+          "EPerCell": 0.18735181623338634
+        },
+        "swapOn": {
+          "fedPerCell": 4.95,
+          "alivePct": 5,
+          "gainPerCell": 2.9699999999999998,
+          "EPerCell": 0.24962236064146057
+        }
+      }
+    },
+    {
+      "cond": "pair-nolink",
+      "mode": "pair",
+      "hidden": 16,
+      "seed": 902,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3629,
+      "train": {
+        "meanFit": 47.958333333333336,
+        "bestFit": 105,
+        "alive": 29,
+        "cells": 48,
+        "gain": 1316.8726239491516,
+        "fedTicks": 2302
+      },
+      "tests": {
+        "linkOn_plasticOff": {
+          "fedPerCell": 31.65,
+          "alivePct": 55.00000000000001,
+          "gainPerCell": 18.990000000000013,
+          "EPerCell": 11.564742674084167
+        },
+        "linkOn_plasticOn": {
+          "fedPerCell": 29.575,
+          "alivePct": 57.49999999999999,
+          "gainPerCell": 17.74500000000001,
+          "EPerCell": 10.650360818880248
+        },
+        "linkOff_plasticOff": {
+          "fedPerCell": 70.225,
+          "alivePct": 72.5,
+          "gainPerCell": 37.11829880563643,
+          "EPerCell": 29.896089304533255
+        },
+        "linkOff_plasticOn": {
+          "fedPerCell": 68.65,
+          "alivePct": 70,
+          "gainPerCell": 36.467225210422086,
+          "EPerCell": 29.560167721847883
+        },
+        "swapOff": {
+          "fedPerCell": 21.075,
+          "alivePct": 32.5,
+          "gainPerCell": 12.645000000000014,
+          "EPerCell": 7.083283000298633
+        },
+        "swapOn": {
+          "fedPerCell": 19.825,
+          "alivePct": 30,
+          "gainPerCell": 11.89500000000001,
+          "EPerCell": 6.662024251338906
+        }
+      }
+    },
+    {
+      "cond": "pair-nolink",
+      "mode": "pair",
+      "hidden": 16,
+      "seed": 903,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3551,
+      "train": {
+        "meanFit": 40.166666666666664,
+        "bestFit": 88,
+        "alive": 29,
+        "cells": 48,
+        "gain": 1156.8000000000013,
+        "fedTicks": 1928
+      },
+      "tests": {
+        "linkOn_plasticOff": {
+          "fedPerCell": 16.425,
+          "alivePct": 27.500000000000004,
+          "gainPerCell": 9.855000000000008,
+          "EPerCell": 4.48715955237442
+        },
+        "linkOn_plasticOn": {
+          "fedPerCell": 17.825,
+          "alivePct": 27.500000000000004,
+          "gainPerCell": 10.69500000000001,
+          "EPerCell": 4.871186462625396
+        },
+        "linkOff_plasticOff": {
+          "fedPerCell": 22.65,
+          "alivePct": 40,
+          "gainPerCell": 13.590000000000014,
+          "EPerCell": 10.468688755912185
+        },
+        "linkOff_plasticOn": {
+          "fedPerCell": 22.575,
+          "alivePct": 40,
+          "gainPerCell": 13.545000000000016,
+          "EPerCell": 10.421253274991917
+        },
+        "swapOff": {
+          "fedPerCell": 20.675,
+          "alivePct": 27.500000000000004,
+          "gainPerCell": 12.405000000000014,
+          "EPerCell": 7.296909967560323
+        },
+        "swapOn": {
+          "fedPerCell": 22.95,
+          "alivePct": 30,
+          "gainPerCell": 13.770000000000014,
+          "EPerCell": 8.446588669981947
+        }
+      }
+    },
+    {
+      "cond": "pair-nolink",
+      "mode": "pair",
+      "hidden": 16,
+      "seed": 904,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3548,
+      "train": {
+        "meanFit": 28.020833333333332,
+        "bestFit": 64.5,
+        "alive": 23,
+        "cells": 48,
+        "gain": 807.0000000000003,
+        "fedTicks": 1345
+      },
+      "tests": {
+        "linkOn_plasticOff": {
+          "fedPerCell": 20.225,
+          "alivePct": 7.5,
+          "gainPerCell": 12.135000000000002,
+          "EPerCell": 3.6413660255267097
+        },
+        "linkOn_plasticOn": {
+          "fedPerCell": 23.125,
+          "alivePct": 10,
+          "gainPerCell": 13.874999999999996,
+          "EPerCell": 4.051761019655928
+        },
+        "linkOff_plasticOff": {
+          "fedPerCell": 63.425,
+          "alivePct": 50,
+          "gainPerCell": 30.784056095281084,
+          "EPerCell": 23.66614606272939
+        },
+        "linkOff_plasticOn": {
+          "fedPerCell": 65.3,
+          "alivePct": 57.49999999999999,
+          "gainPerCell": 32.07594034793439,
+          "EPerCell": 24.68452329199809
+        },
+        "swapOff": {
+          "fedPerCell": 13.4,
+          "alivePct": 0,
+          "gainPerCell": 8.04,
+          "EPerCell": 0
+        },
+        "swapOn": {
+          "fedPerCell": 15.425,
+          "alivePct": 0,
+          "gainPerCell": 9.254999999999999,
+          "EPerCell": 0
+        }
+      }
+    },
+    {
+      "cond": "pair-nolink",
+      "mode": "pair",
+      "hidden": 16,
+      "seed": 905,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3526,
+      "train": {
+        "meanFit": 12.645833333333334,
+        "bestFit": 50,
+        "alive": 9,
+        "cells": 48,
+        "gain": 364.2000000000004,
+        "fedTicks": 607
+      },
+      "tests": {
+        "linkOn_plasticOff": {
+          "fedPerCell": 34.1,
+          "alivePct": 65,
+          "gainPerCell": 20.46000000000002,
+          "EPerCell": 11.70954475657404
+        },
+        "linkOn_plasticOn": {
+          "fedPerCell": 34.4,
+          "alivePct": 70,
+          "gainPerCell": 20.64000000000002,
+          "EPerCell": 11.841641831228022
+        },
+        "linkOff_plasticOff": {
+          "fedPerCell": 46.325,
+          "alivePct": 60,
+          "gainPerCell": 27.73690933662099,
+          "EPerCell": 18.25971439386095
+        },
+        "linkOff_plasticOn": {
+          "fedPerCell": 49.725,
+          "alivePct": 70,
+          "gainPerCell": 29.78988653469322,
+          "EPerCell": 20.404042353973317
+        },
+        "swapOff": {
+          "fedPerCell": 16.775,
+          "alivePct": 35,
+          "gainPerCell": 10.065000000000001,
+          "EPerCell": 3.3585385835298625
+        },
+        "swapOn": {
+          "fedPerCell": 16.85,
+          "alivePct": 42.5,
+          "gainPerCell": 10.110000000000001,
+          "EPerCell": 3.456183873033132
+        }
+      }
+    },
+    {
+      "cond": "single-full-16",
+      "mode": "single-full",
+      "hidden": 16,
+      "seed": 901,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1820,
+      "train": {
+        "meanFit": 226.33333333333334,
+        "bestFit": 447,
+        "alive": 24,
+        "cells": 24,
+        "gain": 2408.7850751687743,
+        "fedTicks": 5432
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 311.4,
+          "alivePct": 100,
+          "gainPerCell": 106.8573767158035,
+          "EPerCell": 93.91872758016608
+        },
+        "plasticOn": {
+          "fedPerCell": 313,
+          "alivePct": 100,
+          "gainPerCell": 106.87046498258982,
+          "EPerCell": 93.9167625261604
+        }
+      }
+    },
+    {
+      "cond": "single-full-16",
+      "mode": "single-full",
+      "hidden": 16,
+      "seed": 902,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1810,
+      "train": {
+        "meanFit": 486.375,
+        "bestFit": 663,
+        "alive": 24,
+        "cells": 24,
+        "gain": 2591.276027139469,
+        "fedTicks": 11673
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 485.6,
+          "alivePct": 100,
+          "gainPerCell": 110.21496788241662,
+          "EPerCell": 98.14629808555725
+        },
+        "plasticOn": {
+          "fedPerCell": 484.8,
+          "alivePct": 100,
+          "gainPerCell": 110.20813271353191,
+          "EPerCell": 98.14538658436524
+        }
+      }
+    },
+    {
+      "cond": "single-full-16",
+      "mode": "single-full",
+      "hidden": 16,
+      "seed": 903,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1850,
+      "train": {
+        "meanFit": 264.625,
+        "bestFit": 474,
+        "alive": 24,
+        "cells": 24,
+        "gain": 2605.5794792168554,
+        "fedTicks": 6351
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 366.2,
+          "alivePct": 100,
+          "gainPerCell": 106.92839237871299,
+          "EPerCell": 96.59423215893669
+        },
+        "plasticOn": {
+          "fedPerCell": 369.7,
+          "alivePct": 100,
+          "gainPerCell": 106.98698662223379,
+          "EPerCell": 96.67471868985551
+        }
+      }
+    },
+    {
+      "cond": "single-full-16",
+      "mode": "single-full",
+      "hidden": 16,
+      "seed": 904,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1850,
+      "train": {
+        "meanFit": 329.7916666666667,
+        "bestFit": 478,
+        "alive": 24,
+        "cells": 24,
+        "gain": 2471.6246763978015,
+        "fedTicks": 7915
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 371.55,
+          "alivePct": 100,
+          "gainPerCell": 112.19263743574979,
+          "EPerCell": 97.53371836964871
+        },
+        "plasticOn": {
+          "fedPerCell": 364.6,
+          "alivePct": 100,
+          "gainPerCell": 111.93149044084726,
+          "EPerCell": 97.243868643463
+        }
+      }
+    },
+    {
+      "cond": "single-full-16",
+      "mode": "single-full",
+      "hidden": 16,
+      "seed": 905,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1730,
+      "train": {
+        "meanFit": 248.41666666666666,
+        "bestFit": 407,
+        "alive": 24,
+        "cells": 24,
+        "gain": 2285.785436275509,
+        "fedTicks": 5962
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 411.65,
+          "alivePct": 100,
+          "gainPerCell": 108.24315902496755,
+          "EPerCell": 98.27253284997339
+        },
+        "plasticOn": {
+          "fedPerCell": 394.3,
+          "alivePct": 100,
+          "gainPerCell": 107.69372945171497,
+          "EPerCell": 97.76542971143826
+        }
+      }
+    },
+    {
+      "cond": "single-full-32",
+      "mode": "single-full",
+      "hidden": 32,
+      "seed": 901,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3243,
+      "train": {
+        "meanFit": 61.75,
+        "bestFit": 165,
+        "alive": 1,
+        "cells": 24,
+        "gain": 889.2000000000005,
+        "fedTicks": 1482
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 189.25,
+          "alivePct": 90,
+          "gainPerCell": 112.2335506704605,
+          "EPerCell": 51.21279417312438
+        },
+        "plasticOn": {
+          "fedPerCell": 185.6,
+          "alivePct": 85,
+          "gainPerCell": 109.97494575727202,
+          "EPerCell": 50.75505908572052
+        }
+      }
+    },
+    {
+      "cond": "single-full-32",
+      "mode": "single-full",
+      "hidden": 32,
+      "seed": 902,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3242,
+      "train": {
+        "meanFit": 252.125,
+        "bestFit": 386,
+        "alive": 24,
+        "cells": 24,
+        "gain": 3339.1891940818236,
+        "fedTicks": 6051
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 371.4,
+          "alivePct": 100,
+          "gainPerCell": 147.03416076034924,
+          "EPerCell": 99.48812930668763
+        },
+        "plasticOn": {
+          "fedPerCell": 372.05,
+          "alivePct": 100,
+          "gainPerCell": 147.09482456405027,
+          "EPerCell": 99.31994700002399
+        }
+      }
+    },
+    {
+      "cond": "single-full-32",
+      "mode": "single-full",
+      "hidden": 32,
+      "seed": 903,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3212,
+      "train": {
+        "meanFit": 69.16666666666667,
+        "bestFit": 177,
+        "alive": 7,
+        "cells": 24,
+        "gain": 996.0000000000009,
+        "fedTicks": 1660
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 97.6,
+          "alivePct": 50,
+          "gainPerCell": 58.55999999999998,
+          "EPerCell": 12.536626956674125
+        },
+        "plasticOn": {
+          "fedPerCell": 88.45,
+          "alivePct": 45,
+          "gainPerCell": 53.06999999999998,
+          "EPerCell": 9.95167130491334
+        }
+      }
+    },
+    {
+      "cond": "single-full-32",
+      "mode": "single-full",
+      "hidden": 32,
+      "seed": 904,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3179,
+      "train": {
+        "meanFit": 79.91666666666667,
+        "bestFit": 162,
+        "alive": 18,
+        "cells": 24,
+        "gain": 1150.8000000000006,
+        "fedTicks": 1918
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 72.45,
+          "alivePct": 45,
+          "gainPerCell": 43.470000000000006,
+          "EPerCell": 16.65483460620149
+        },
+        "plasticOn": {
+          "fedPerCell": 72.4,
+          "alivePct": 50,
+          "gainPerCell": 43.44000000000001,
+          "EPerCell": 16.732227991717945
+        }
+      }
+    },
+    {
+      "cond": "single-full-32",
+      "mode": "single-full",
+      "hidden": 32,
+      "seed": 905,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 3117,
+      "train": {
+        "meanFit": 45.083333333333336,
+        "bestFit": 162,
+        "alive": 5,
+        "cells": 24,
+        "gain": 649.1999999999998,
+        "fedTicks": 1082
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 80.6,
+          "alivePct": 60,
+          "gainPerCell": 47.47688062481449,
+          "EPerCell": 12.149479788224898
+        },
+        "plasticOn": {
+          "fedPerCell": 78.9,
+          "alivePct": 55.00000000000001,
+          "gainPerCell": 46.70415673680412,
+          "EPerCell": 13.025154389723138
+        }
+      }
+    },
+    {
+      "cond": "single-x",
+      "mode": "single-x",
+      "hidden": 16,
+      "seed": 901,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1763,
+      "train": {
+        "meanFit": 4.833333333333333,
+        "bestFit": 22,
+        "alive": 1,
+        "cells": 24,
+        "gain": 69.6,
+        "fedTicks": 116
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 43.85,
+          "alivePct": 60,
+          "gainPerCell": 26.310000000000013,
+          "EPerCell": 20.94864289176755
+        },
+        "plasticOn": {
+          "fedPerCell": 41.25,
+          "alivePct": 55.00000000000001,
+          "gainPerCell": 24.750000000000014,
+          "EPerCell": 19.58530378589812
+        }
+      }
+    },
+    {
+      "cond": "single-x",
+      "mode": "single-x",
+      "hidden": 16,
+      "seed": 902,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1791,
+      "train": {
+        "meanFit": 35,
+        "bestFit": 133,
+        "alive": 13,
+        "cells": 24,
+        "gain": 504.0000000000002,
+        "fedTicks": 840
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 68.05,
+          "alivePct": 95,
+          "gainPerCell": 40.830000000000034,
+          "EPerCell": 22.8002122055391
+        },
+        "plasticOn": {
+          "fedPerCell": 71.55,
+          "alivePct": 95,
+          "gainPerCell": 42.93000000000002,
+          "EPerCell": 26.296884514396105
+        }
+      }
+    },
+    {
+      "cond": "single-x",
+      "mode": "single-x",
+      "hidden": 16,
+      "seed": 903,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1743,
+      "train": {
+        "meanFit": 13.791666666666666,
+        "bestFit": 87,
+        "alive": 6,
+        "cells": 24,
+        "gain": 198.6000000000002,
+        "fedTicks": 331
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 25.8,
+          "alivePct": 30,
+          "gainPerCell": 15.48000000000001,
+          "EPerCell": 2.4844732555711753
+        },
+        "plasticOn": {
+          "fedPerCell": 28.95,
+          "alivePct": 40,
+          "gainPerCell": 17.37000000000001,
+          "EPerCell": 4.903973159544152
+        }
+      }
+    },
+    {
+      "cond": "single-x",
+      "mode": "single-x",
+      "hidden": 16,
+      "seed": 904,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1717,
+      "train": {
+        "meanFit": 26.375,
+        "bestFit": 101,
+        "alive": 9,
+        "cells": 24,
+        "gain": 379.8000000000005,
+        "fedTicks": 633
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 55.85,
+          "alivePct": 80,
+          "gainPerCell": 33.51000000000003,
+          "EPerCell": 26.65180173781159
+        },
+        "plasticOn": {
+          "fedPerCell": 56.6,
+          "alivePct": 80,
+          "gainPerCell": 33.96000000000004,
+          "EPerCell": 27.162252793273133
+        }
+      }
+    },
+    {
+      "cond": "single-x",
+      "mode": "single-x",
+      "hidden": 16,
+      "seed": 905,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1816,
+      "train": {
+        "meanFit": 25.5,
+        "bestFit": 79,
+        "alive": 8,
+        "cells": 24,
+        "gain": 367.20000000000016,
+        "fedTicks": 612
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 40.3,
+          "alivePct": 45,
+          "gainPerCell": 24.180000000000017,
+          "EPerCell": 6.934065317231273
+        },
+        "plasticOn": {
+          "fedPerCell": 39.55,
+          "alivePct": 45,
+          "gainPerCell": 23.73000000000002,
+          "EPerCell": 7.2934761357727185
+        }
+      }
+    },
+    {
+      "cond": "single-y",
+      "mode": "single-y",
+      "hidden": 16,
+      "seed": 901,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1689,
+      "train": {
+        "meanFit": 11.208333333333334,
+        "bestFit": 77,
+        "alive": 4,
+        "cells": 24,
+        "gain": 161.40000000000015,
+        "fedTicks": 269
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 117.1,
+          "alivePct": 70,
+          "gainPerCell": 53.04823171912991,
+          "EPerCell": 46.19291349750578
+        },
+        "plasticOn": {
+          "fedPerCell": 115.1,
+          "alivePct": 70,
+          "gainPerCell": 52.128637157684054,
+          "EPerCell": 45.31403034380189
+        }
+      }
+    },
+    {
+      "cond": "single-y",
+      "mode": "single-y",
+      "hidden": 16,
+      "seed": 902,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1693,
+      "train": {
+        "meanFit": 63.583333333333336,
+        "bestFit": 171,
+        "alive": 18,
+        "cells": 24,
+        "gain": 860.7603227663062,
+        "fedTicks": 1526
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 43.9,
+          "alivePct": 60,
+          "gainPerCell": 25.593640117709604,
+          "EPerCell": 19.610373809980143
+        },
+        "plasticOn": {
+          "fedPerCell": 43.9,
+          "alivePct": 60,
+          "gainPerCell": 25.742611739491633,
+          "EPerCell": 19.818077468536842
+        }
+      }
+    },
+    {
+      "cond": "single-y",
+      "mode": "single-y",
+      "hidden": 16,
+      "seed": 903,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1732,
+      "train": {
+        "meanFit": 51.708333333333336,
+        "bestFit": 180,
+        "alive": 17,
+        "cells": 24,
+        "gain": 744.5999999999999,
+        "fedTicks": 1241
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 68.75,
+          "alivePct": 55.00000000000001,
+          "gainPerCell": 38.976251698812376,
+          "EPerCell": 32.892111834907006
+        },
+        "plasticOn": {
+          "fedPerCell": 69.75,
+          "alivePct": 55.00000000000001,
+          "gainPerCell": 39.13907263955811,
+          "EPerCell": 33.31129463291966
+        }
+      }
+    },
+    {
+      "cond": "single-y",
+      "mode": "single-y",
+      "hidden": 16,
+      "seed": 904,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1747,
+      "train": {
+        "meanFit": 79.25,
+        "bestFit": 118,
+        "alive": 19,
+        "cells": 24,
+        "gain": 1141.200000000001,
+        "fedTicks": 1902
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 76.1,
+          "alivePct": 75,
+          "gainPerCell": 45.660000000000046,
+          "EPerCell": 19.380582391622234
+        },
+        "plasticOn": {
+          "fedPerCell": 75.15,
+          "alivePct": 70,
+          "gainPerCell": 45.090000000000046,
+          "EPerCell": 19.039404792131034
+        }
+      }
+    },
+    {
+      "cond": "single-y",
+      "mode": "single-y",
+      "hidden": 16,
+      "seed": 905,
+      "gens": 100,
+      "colonies": 24,
+      "trainMs": 1767,
+      "train": {
+        "meanFit": 69.95833333333333,
+        "bestFit": 105,
+        "alive": 22,
+        "cells": 24,
+        "gain": 1007.4000000000016,
+        "fedTicks": 1679
+      },
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 70.65,
+          "alivePct": 75,
+          "gainPerCell": 42.39000000000003,
+          "EPerCell": 23.87404733900156
+        },
+        "plasticOn": {
+          "fedPerCell": 69.35,
+          "alivePct": 70,
+          "gainPerCell": 41.61000000000003,
+          "EPerCell": 23.678478256346484
+        }
+      }
+    }
+  ],
+  "summary": {
+    "pair-link": {
+      "n": 5,
+      "trainMeanFit": 58.26666666666667,
+      "trainBestFit": 123.6,
+      "tests": {
+        "linkOn_plasticOff": {
+          "fedPerCell": 93.86999999999999,
+          "alivePct": 72,
+          "gainPerCell": 47.151930052746444,
+          "EPerCell": 36.42576434501784
+        },
+        "linkOn_plasticOn": {
+          "fedPerCell": 93.955,
+          "alivePct": 73,
+          "gainPerCell": 47.49915407258551,
+          "EPerCell": 36.95192892530788
+        },
+        "linkOff_plasticOff": {
+          "fedPerCell": 39.205,
+          "alivePct": 44,
+          "gainPerCell": 22.17027260371763,
+          "EPerCell": 16.400040921223386
+        },
+        "linkOff_plasticOn": {
+          "fedPerCell": 39.295,
+          "alivePct": 46.5,
+          "gainPerCell": 22.211191404633038,
+          "EPerCell": 16.6043738107089
+        },
+        "swapOff": {
+          "fedPerCell": 55.294999999999995,
+          "alivePct": 62,
+          "gainPerCell": 30.28994660447549,
+          "EPerCell": 20.311885206602994
+        },
+        "swapOn": {
+          "fedPerCell": 55.504999999999995,
+          "alivePct": 63.5,
+          "gainPerCell": 30.452353633969473,
+          "EPerCell": 20.61273144010486
+        }
+      }
+    },
+    "pair-nolink": {
+      "n": 5,
+      "trainMeanFit": 33.57083333333334,
+      "trainBestFit": 77.1,
+      "tests": {
+        "linkOn_plasticOff": {
+          "fedPerCell": 22.32,
+          "alivePct": 34,
+          "gainPerCell": 13.39200000000001,
+          "EPerCell": 6.526328642055586
+        },
+        "linkOn_plasticOn": {
+          "fedPerCell": 23.15,
+          "alivePct": 37,
+          "gainPerCell": 13.890000000000006,
+          "EPerCell": 6.605231600066259
+        },
+        "linkOff_plasticOff": {
+          "fedPerCell": 50.04,
+          "alivePct": 55.5,
+          "gainPerCell": 27.50236310628094,
+          "EPerCell": 20.93702929987105
+        },
+        "linkOff_plasticOn": {
+          "fedPerCell": 50.655,
+          "alivePct": 58.5,
+          "gainPerCell": 27.984289641563862,
+          "EPerCell": 21.462203907398948
+        },
+        "swapOff": {
+          "fedPerCell": 15.319999999999999,
+          "alivePct": 19.5,
+          "gainPerCell": 9.192000000000004,
+          "EPerCell": 3.585216673524441
+        },
+        "swapOn": {
+          "fedPerCell": 16,
+          "alivePct": 21.5,
+          "gainPerCell": 9.600000000000005,
+          "EPerCell": 3.762883830999089
+        }
+      }
+    },
+    "single-full-16": {
+      "n": 5,
+      "trainMeanFit": 311.10833333333335,
+      "trainBestFit": 493.8,
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 389.28000000000003,
+          "alivePct": 100,
+          "gainPerCell": 108.8873066875301,
+          "EPerCell": 96.89310180885641
+        },
+        "plasticOn": {
+          "fedPerCell": 385.28,
+          "alivePct": 100,
+          "gainPerCell": 108.73816084218353,
+          "EPerCell": 96.7492332310565
+        }
+      }
+    },
+    "single-full-32": {
+      "n": 5,
+      "trainMeanFit": 101.60833333333333,
+      "trainBestFit": 210.4,
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 162.26000000000002,
+          "alivePct": 69,
+          "gainPerCell": 81.75491841112486,
+          "EPerCell": 38.408372966182505
+        },
+        "plasticOn": {
+          "fedPerCell": 159.48,
+          "alivePct": 67,
+          "gainPerCell": 80.05678541162527,
+          "EPerCell": 37.956811954419784
+        }
+      }
+    },
+    "single-x": {
+      "n": 5,
+      "trainMeanFit": 21.1,
+      "trainBestFit": 84.4,
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 46.77,
+          "alivePct": 62,
+          "gainPerCell": 28.06200000000002,
+          "EPerCell": 15.963839081584137
+        },
+        "plasticOn": {
+          "fedPerCell": 47.58,
+          "alivePct": 63,
+          "gainPerCell": 28.54800000000002,
+          "EPerCell": 17.048378077776846
+        }
+      }
+    },
+    "single-y": {
+      "n": 5,
+      "trainMeanFit": 55.141666666666666,
+      "trainBestFit": 130.2,
+      "tests": {
+        "plasticOff": {
+          "fedPerCell": 75.3,
+          "alivePct": 67,
+          "gainPerCell": 41.13362470713039,
+          "EPerCell": 28.39000577460334
+        },
+        "plasticOn": {
+          "fedPerCell": 74.65,
+          "alivePct": 65,
+          "gainPerCell": 40.74206430734678,
+          "EPerCell": 28.23225709874718
+        }
+      }
+    }
+  }
+}

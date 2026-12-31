@@ -1,0 +1,1 @@
+{"candidates":[1,24],"train":[101,106],"test":[701,712],"random":[51,54],"selection":"max total absorbed energy fixed, tie lowest id","layouts":"odd uniform even clustered","duration":40,"dt":0.05,"conditions":["random","fixed","plastic","off","rotated","plasticOff","external"]}

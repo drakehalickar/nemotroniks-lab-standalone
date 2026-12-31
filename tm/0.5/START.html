@@ -1,0 +1,24 @@
+<!doctype html><html lang=ru><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'unsafe-inline';connect-src 'none'"><title>TM-LAB 0.5 · Заряд</title>
+<style>
+body{background:#08141c;color:#e5f3f6;font:16px/1.4 'Segoe UI',sans-serif;max-width:1240px;margin:auto;padding:2vw}h1,h3,p{margin:4px 0 12px}b,small{color:#5ce6c2}p,label,summary{color:#adbeca}main{display:grid;grid-template-columns:1.6fr 1fr;gap:16px}section,aside{background:#112431;padding:16px;border-radius:16px;border:1px solid #2a4150;min-width:0;overflow:auto}canvas{width:100%;display:block;background:#07131d;border-radius:12px}#arena{max-height:65vh;object-fit:contain}button,input,select{color:inherit;background:#203949;border:1px solid #476279;padding:9px;font:inherit;border-radius:9px;cursor:pointer}button:hover{border-color:#52e7ce}button:disabled{opacity:.45}#go{background:#60e2c3;color:#062523;font-weight:bold}header,nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0}header{justify-content:space-between}label{display:block;margin:10px 0}input[type=checkbox]{accent-color:#5ce6c2;transform:scale(1.35);margin-right:9px}input[type=number]{width:95px}table{width:100%;text-align:right;white-space:nowrap;border-collapse:collapse}td,th{padding:7px;border-bottom:1px solid #345064}th{color:#a7c8db}summary{cursor:pointer}#meter{font-variant-numeric:tabular-nums;color:#fac27b}#net{max-height:240px;object-fit:contain}#trace{margin-top:12px}section{margin-bottom:14px}@media(max-width:800px){main{display:block}aside{margin-bottom:15px}}
+
+progress{width:100%;height:25px;accent-color:#7cf2ae}#arena{max-height:none;object-fit:fill;cursor:crosshair}#charge{font-size:34px}aside{align-self:start}#live{font-size:18px;line-height:1.75}select{max-width:100%}#status{color:#ffc681}#results{overflow:auto}
+</style><header><div><b>TM-LAB　/　0.5　 •　 ОФЛАЙН</b><h1>В поисках энергии</h1></div><button id=save>Скачать JSON</button></header>
+<p>Попробуйте выбранную сеть, затем повторите карту без направления. Зелёные точки дают до 24 единиц заряда. Серые восстанавливаются 8 секунд.</p>
+<nav><button id=go>▶ Запуск</button><button id=stop>Стоп</button><button id=reset>Сброс</button><button id=move>Переместить источники</button><b id=status></b></nav>
+<main><section><canvas id=arena width=650 height=650></canvas>
+<p>Щелчок по карте добавит точку. Голубая стрелка — показание датчика, оранжевая — тяга. Кольцо показывает радиус сбора.</p></section>
+<aside><b>ЗАРЯД КЛЕТКИ</b><div id=charge></div><progress id=bar max=100 value=60></progress>
+<div id=live></div>
+<label>Режим <select id=mode><option value=fixed>Выбранная конфигурация</option><option value=random>Случайная</option><option value=plastic>Обучение</option></select></label>
+<label>Карта <select id=map></select></label>
+<label><input id=off type=checkbox>Выключить направление</label>
+<label><input id=freeze type=checkbox checked>Заморозить пластичность</label>
+<details><summary>Сигнал и скорость показа</summary><label>Датчик <select id=dir><option value=on>К источнику</option><option value=rotated>Поворот 90°</option><option value=reverse>Разворот 180°</option></select></label>
+<label>Скорость <select id=speed><option>1</option><option>4</option><option>10</option></select> ×</label></details>
+<p id=choice></p>
+<small>Карта и режим сбрасывают одиночный опыт. Переключатели работают на ходу. При нулевом заряде движение прекращается. Предел опыта 40 с.</small></aside></main>
+<section><button id=compare>Сравнить на 12 новых картах</button> <b id=info></b>
+<p>Серия независима от правок на карте. Отбор идёт по полученной энергии на шести других картах с замороженными весами. В режиме обучения веса меняются только в течение одной жизни.</p><div id=results></div>
+<small>Средние за опыт. Время ограничено 40 с. Больше сборов может означать больше затрат. Внешний ориентир напрямую следует стрелке, он не участвует в отборе.</small></section>
+<script src=core.js></script><script src=ui.js></script></html>

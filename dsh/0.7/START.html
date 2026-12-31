@@ -1,0 +1,25 @@
+<!doctype html><html lang=ru><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'unsafe-inline';connect-src 'none'"><title>TM-LAB 0.7 · Колония</title>
+<style>
+body{background:#08141c;color:#e5f3f6;font:16px/1.4 'Segoe UI',sans-serif;max-width:1240px;margin:auto;padding:2vw}h1,h3,p{margin:4px 0 12px}b,small{color:#5ce6c2}p,label,summary{color:#adbeca}main{display:grid;grid-template-columns:1.6fr 1fr;gap:16px}section,aside{background:#112431;padding:16px;border-radius:16px;border:1px solid #2a4150;min-width:0;overflow:auto}canvas{width:100%;display:block;background:#07131d;border-radius:12px}#arena{max-height:65vh;object-fit:contain}button,input,select{color:inherit;background:#203949;border:1px solid #476279;padding:9px;font:inherit;border-radius:9px;cursor:pointer}button:hover{border-color:#52e7ce}button:disabled{opacity:.45}#go{background:#60e2c3;color:#062523;font-weight:bold}header,nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0}header{justify-content:space-between}label{display:block;margin:10px 0}input[type=checkbox]{accent-color:#5ce6c2;transform:scale(1.35);margin-right:9px}input[type=number]{width:95px}table{width:100%;text-align:right;white-space:nowrap;border-collapse:collapse}td,th{padding:7px;border-bottom:1px solid #345064}th{color:#a7c8db}summary{cursor:pointer}#meter{font-variant-numeric:tabular-nums;color:#fac27b}#net{max-height:240px;object-fit:contain}#trace{margin-top:12px}section{margin-bottom:14px}@media(max-width:800px){main{display:block}aside{margin-bottom:15px}}
+
+progress{width:100%;height:25px;accent-color:#7cf2ae}#arena{max-height:none;object-fit:fill;cursor:crosshair}#charge{font-size:34px}aside{align-self:start}#live{font-size:18px;line-height:1.75}select{max-width:100%}#status{color:#ffc681}#results{overflow:auto}
+
+#num{font-size:34px}#metrics,#unit{line-height:1.8}#unit{border-left:3px solid #ffba75;padding-left:12px}#arena{max-height:none;object-fit:fill;cursor:crosshair}aside{align-self:start}#plot{margin-top:12px}#table{overflow:auto}#table tr:nth-child(even){background:#193446}
+</style>
+<header><div><b>TM-LAB　/　0.7　 •　 ОФЛАЙН</b><h1>Колония на общей карте · отбор поколений</h1></div><button id=save>Скачать JSON</button></header>
+<p>У каждой клетки своя сеть №21. Ближайший сосед может менять ощущение собственного заряда. Все конкурируют за 48 источников. Каждые 40 с — отбор: клетки с лучшей приспособленностью (прожитые такты + собранная энергия) оставляют потомство, лучшие копируются без изменений, остальные получают мутировавшие веса.</p>
+<nav><button id=go>▶ Запуск</button><button id=stop>Стоп</button><button id=reset>Сброс</button><b id=status></b></nav>
+<main><section><canvas width=700 height=700 id=arena></canvas><p>Выберите клетку на карте. Зелёная — заряжена, красная — близка к истощению, серый крест — погибла. Голубые кольца — доступное питание. Линии показывают приём сигнала. Белая черта на клетке — моторная команда.</p></section>
+<aside><b>ЖИВЫЕ КЛЕТКИ</b><div id=num></div>
+<label>Число клеток <select id=count><option>1</option><option>8</option><option selected>32</option><option>64</option></select></label>
+<label>Карта <select id=seed><option>901</option><option>902</option><option>903</option></select>　Скорость <select id=speed><option>1</option><option selected>4</option><option>10</option></select> ×</label>
+<label><input type=checkbox id=link checked>Сигнал ближайшего соседа</label>
+<label><input type=checkbox id=plastic checked>Пластичность</label>
+<label><input type=checkbox id=evolve checked>Отбор поколений</label>
+<label>Поколений <select id=gens><option>1</option><option>5</option><option selected>10</option><option>20</option><option>50</option></select></label>
+<div id=metrics></div><canvas id=plot width=450 height=108></canvas><small>Доля живых · весь прогон · 1 поколение = 40 с</small>
+<h3>Клетка <select id=pick></select></h3><div id=unit></div>
+<p>Переключатели связи и пластичности действуют сразу. Смена карты, размера, числа поколений или отбора сбрасывает одиночный опыт. Сравнение независимо от него.</p></aside></main>
+<section><button id=compare>Сравнить режимы</button> <b id=progress></b>
+<p>По три карты на каждый вариант, 5 поколений с отбором в каждом опыте. Одинаковый запас и расположение источников в каждой паре. Контакт означает близость. Группа — цепочка из двух и более близких клеток. Притяжения и передачи энергии нет. Значения в таблице — последнее поколение, усреднённое по картам.</p><div id=table></div><small>Скопление клеток само по себе не означает образование ткани. Сравните, растут ли живы/питание/возраст от поколения к поколению в одиночном опыте.</small></section>
+<script src=cell.js></script><script src=core.js></script><script src=ui.js></script></html>
